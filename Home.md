@@ -50,4 +50,5 @@ watch:{
 :style='...' :key='times'
 
 7.至此完美使用
-拿代码取余下几个文件
+
+拿代码取余下几个文件<template><css><script>
