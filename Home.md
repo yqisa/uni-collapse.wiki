@@ -1,12 +1,17 @@
 Welcome to the uni-collapse wiki!
+
 1.需求
 使用uni-collapse组件支持三级及三级以上嵌套实现多级面板
+
 2.场景
 实现多级文件夹及多级数组的菜单
+
 3.实现方式
 uni-collapse多级嵌套
+
 4.遇到的问题
 uni-collapse-item内嵌套的下级uni-collapse展开后整体dom高度无法撑开。导致下级uni-collapse内的uni-collapse-item被遮挡。
+
 5.解决方法
 
     给子级uni-collapse下的uni-collapse-item加上动态高度，高度计算等于下级元素长度*元素高度即可 如:style=itemboards.charts.length*42。此处别忘了加上元素自己高度。
