@@ -23,7 +23,7 @@
 						</template>
 						<uni-collapse class="childgrop" ref="collapse1" v-if="item.boards.length>0" accordion v-model="value1" :key='times'>
 						
-							<uni-collapse-item :title="itemboards.bname" :style="parseInt(value1) === parseInt(indexboards)?'height:'+(itemboards.charts.length*42+100)+'px':'height:50px'" v-for="(itemboards,indexboards) in item.boards" :key="'boards'+indexboards">
+							<uni-collapse-item :title="itemboards.bname" :style="parseInt(value1) === parseInt(indexboards)?'height:'+(itemboards.charts.length*42+50)+'px':'height:50px'" v-for="(itemboards,indexboards) in item.boards" :key="'boards'+indexboards">
 								<view class='echarts-ul'>
 									<view class='echarts-li' v-for="(itemcharts,indexcharts) in itemboards.charts" :key="'charts'+indexcharts">
 																			
